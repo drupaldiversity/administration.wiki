@@ -1,0 +1,1 @@
+This page will list - at a highish level - the things we believe the speaker selection committee can do to have a more diverse speaker line up at DrupalCon Baltimore. 
