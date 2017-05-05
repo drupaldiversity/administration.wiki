@@ -1,7 +1,7 @@
 ## Guideline Navigation
 
 * [Participation](#participation)
-  * [Participant Guidelines](#di-participant-guidelines)
-  * [Policy](#di-policy)
-  * [Moderation Guidelines](#di-moderation-guidelines)
-  * [Resources](#di-participation-resources)
+  * [Participant Guidelines](#user-content-participant-guidelines)
+  * [Policy](#user-content-policy)
+  * [Moderation Guidelines](#user-content-moderation-guidelines)
+  * [Resources](#user-content-resources)
