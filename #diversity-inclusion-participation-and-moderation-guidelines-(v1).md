@@ -2,7 +2,7 @@
 ## Participation
 ### Overview
 DD&I spaces (these include online spaces like the slack channel, github repo, and physical spaces like DD&I-organized BoFs at events or DD&I tables in event exhibit halls) are dedicated to providing a harassment-free experience for everyone, regardless of gender and gender identity, age, sexual orientation, disability, physical appearance, body size, race, or religion (or lack thereof). We do not tolerate harassment of Participants in any form. Sexual language and imagery is not appropriate.
-### (Participant Guidelines)[#di-participant-guidelines]
+### Participant Guidelines
 
 Written specifically for DD&I slack, but to be adapted for other spaces.
 
@@ -45,7 +45,7 @@ This forum should be considered public, assume that anyone can and may read anyt
 1. Follow the event's Code of Conduct, if there is one.
 2. Do not touch people, their mobility devices, or other assistive equipment without their consent. If someone asks you to stop a certain behavior, cease immediately.
 
-## (Policy)[#di-policy]
+## Policy
 
 DD&I has no tolerance for any activity which could be construed as:
 - incitement to racial hatred
@@ -60,7 +60,7 @@ While we believe in the concept of freedom of thought and freedom of expression,
 
 We reserve the right to terminate anyone's access to the DD&I spaces.
 
-## (Moderation Guidelines)[#di-moderation-guidelines]
+## Moderation Guidelines
 Written specifically for slack, but to be adapted for other spaces.
 
 
@@ -98,7 +98,7 @@ The kick is *not* a ban. There are times when disruptive or "triggering" comment
 - Keep self care in mind. Announce when you are not in a place to be a moderator. Announce when you are taking a step back or taking a break. When possible, give an estimate for when you will next be available.
 - Create and use slackbot responses when appropriate. https://drupal.slack.com/customize/slackbot Consider making them short and convenient to type while unique enough they will not be automatically triggered when not intended, for example: preface with ! like "!di stay on topic", "!di guidelines", etc.
 
-## (Resources)[#di-participation-resources]
+## Resources
 - http://blog.socious.com/online-community-management-an-overview-on-community-moderation-guidelines
 - https://www.drupal.org/irc/courtesy
 - http://www.edchange.org/multicultural/activities/groundrules.html 
