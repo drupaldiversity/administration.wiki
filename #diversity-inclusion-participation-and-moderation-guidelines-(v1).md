@@ -99,3 +99,5 @@ The kick is *not* a ban. There are times when disruptive or "triggering" comment
 - https://www.drupal.org/irc/courtesy
 - http://www.edchange.org/multicultural/activities/groundrules.html 
 - https://alterconf.com/code-of-conduct 
+
+As an addendum, this document was originally drafted in collaboration, here: https://docs.google.com/document/d/1jSQ_UJhV9ZQUxVkdDfsBlQ8YfuO5EtV82HWwiunZ_T8/edit
