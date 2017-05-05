@@ -1,8 +1,8 @@
 
-## Participation
+## (Participation)[#di-participation]
 ### Overview
 DD&I spaces (these include online spaces like the slack channel, github repo, and physical spaces like DD&I-organized BoFs at events or DD&I tables in event exhibit halls) are dedicated to providing a harassment-free experience for everyone, regardless of gender and gender identity, age, sexual orientation, disability, physical appearance, body size, race, or religion (or lack thereof). We do not tolerate harassment of Participants in any form. Sexual language and imagery is not appropriate.
-### Participant Guidelines
+### (Participant Guidelines)[#di-participant-guidelines]
 
 Written specifically for DD&I slack, but to be adapted for other spaces.
 
@@ -44,7 +44,8 @@ This forum should be considered public, assume that anyone can and may read anyt
 
 1. Follow the event's Code of Conduct, if there is one.
 2. Do not touch people, their mobility devices, or other assistive equipment without their consent. If someone asks you to stop a certain behavior, cease immediately.
-## Policy
+
+## (Policy)[#di-policy]
 
 DD&I has no tolerance for any activity which could be construed as:
 - incitement to racial hatred
@@ -58,7 +59,8 @@ We run with a zero-tolerance policy for libel and defamation.
 While we believe in the concept of freedom of thought and freedom of expression, we do not operate on the basis of absolute freedom of speech and we impose limitations, for example, on "hate speech".
 
 We reserve the right to terminate anyone's access to the DD&I spaces.
-## Moderation Guidelines
+
+## (Moderation Guidelines)[#di-moderation-guidelines]
 Written specifically for slack, but to be adapted for other spaces.
 
 
@@ -89,12 +91,14 @@ The kick is *not* a ban. There are times when disruptive or "triggering" comment
 - We are, again, on the border of #governance so would like to remind you that unless we have a _specific_ idea about procedures that will impact diversity and inclusion, to please hop over to that room.
 - Thank you for being willing to move governance topics to that channel. There IS overlap, they do intersect, and people's feelings about one impact the other.  There are no perfect boundaries, but - like with everything else - we're trying to set a few.
 - ...more examples
+
 ### Tips for slack moderators
 - Add di-moderators to slack preferences as a highlighted word.
 - When changing your role from a participant to a moderator, indicate this by prefacing your moderator statements with an indicator, for example: Putting my moderator hat on… Acting as a moderator now… When switching back, add clarity to your role using phrases for example: Taking off my moderator hat… Stepping down from moderating now… In my opinion… Speaking as myself…
 - Keep self care in mind. Announce when you are not in a place to be a moderator. Announce when you are taking a step back or taking a break. When possible, give an estimate for when you will next be available.
 - Create and use slackbot responses when appropriate. https://drupal.slack.com/customize/slackbot Consider making them short and convenient to type while unique enough they will not be automatically triggered when not intended, for example: preface with ! like "!di stay on topic", "!di guidelines", etc.
-## Resources
+
+## (Resources)[#di-participation-resources]
 - http://blog.socious.com/online-community-management-an-overview-on-community-moderation-guidelines
 - https://www.drupal.org/irc/courtesy
 - http://www.edchange.org/multicultural/activities/groundrules.html 
