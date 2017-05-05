@@ -1,5 +1,5 @@
 
-## (Participation)[#di-participation]
+## Participation
 ### Overview
 DD&I spaces (these include online spaces like the slack channel, github repo, and physical spaces like DD&I-organized BoFs at events or DD&I tables in event exhibit halls) are dedicated to providing a harassment-free experience for everyone, regardless of gender and gender identity, age, sexual orientation, disability, physical appearance, body size, race, or religion (or lack thereof). We do not tolerate harassment of Participants in any form. Sexual language and imagery is not appropriate.
 ### (Participant Guidelines)[#di-participant-guidelines]
