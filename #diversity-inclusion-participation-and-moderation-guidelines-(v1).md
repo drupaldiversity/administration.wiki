@@ -49,7 +49,7 @@ This forum should be considered public, assume that anyone can and may read anyt
 DD&I has no tolerance for any activity which could be construed as:
 - incitement to racial hatred
 - incitement to religious hatred
-- or any other behaviour meant to deliberately bring upon a person harassment.
+- or any other behaviour meant to deliberately bring harassment upon a person.
 
 We do not tolerate harassment on the grounds of gender and gender identity, age, sexual orientation, disability, physical appearance, body size, race, or religion (or lack thereof). We do not tolerate harassment of Participants in any form. 
 
