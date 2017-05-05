@@ -60,6 +60,8 @@ While we believe in the concept of freedom of thought and freedom of expression,
 We reserve the right to terminate anyone's access to the DD&I spaces.
 ## Moderation Guidelines
 Written specifically for slack, but to be adapted for other spaces.
+
+
 ### Moderation Responses
 
 **Generally**
