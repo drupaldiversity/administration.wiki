@@ -100,4 +100,7 @@ The kick is *not* a ban. There are times when disruptive or "triggering" comment
 - http://www.edchange.org/multicultural/activities/groundrules.html 
 - https://alterconf.com/code-of-conduct 
 
-As an addendum, this document was originally drafted in collaboration, here: https://docs.google.com/document/d/1jSQ_UJhV9ZQUxVkdDfsBlQ8YfuO5EtV82HWwiunZ_T8/edit
+As an addendum, this document was originally drafted in collaboration, here: https://docs.google.com/document/d/1jSQ_UJhV9ZQUxVkdDfsBlQ8YfuO5EtV82HWwiunZ_T8
+
+If you have feedback on these guidelines, we'd love to hear it.  Please add your thoughts here
+https://github.com/drupaldiversity/administration/issues/68
