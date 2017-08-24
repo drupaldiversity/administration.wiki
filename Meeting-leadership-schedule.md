@@ -2,16 +2,16 @@
 |--------------------------------|------------| 
 | Thursday, August 17, 2017    | fatima     | 
 | Thursday, August 24, 2017    | heyrocker  | 
-| Thursday, August 31, 2017    |            | 
+| Thursday, August 31, 2017    | rubyji     | 
 | Thursday, September 7, 2017  | fatima     | 
-| Thursday, September 14, 2017 |            | 
+| Thursday, September 14, 2017 | rubyji     | 
 | Thursday, September 21, 2017 | heyrocker  | 
-| Thursday, September 28, 2017 |            | 
+| Thursday, September 28, 2017 | rubyji     | 
 | Thursday, October 5, 2017    | drnikki    | 
 | Thursday, October 12, 2017   | fatima     | 
 | Thursday, October 19, 2017   | heyrocker  | 
 | Thursday, October 26, 2017   | fatima     | 
-| Thursday, November 2, 2017   |            | 
+| Thursday, November 2, 2017   | rubyji     | 
 | Thursday, November 9, 2017   | fatima     | 
 | Thursday, November 16, 2017  | drnikki    | 
 | Thursday, November 23, 2017  | no meeting | 
