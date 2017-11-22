@@ -15,7 +15,7 @@
 | Thursday, November 9, 2017   | fatima     | 
 | Thursday, November 16, 2017  | drnikki    | 
 | Thursday, November 23, 2017  | no meeting | 
-| Thursday, November 30, 2017  | heyrocker  | 
+| Thursday, November 30, 2017  | fatima     | 
 | Thursday, December 7, 2017   | drnikki    | 
 | Thursday, December 14, 2017  | drnikki    | 
 | Thursday, December 21, 2017  | no meeting | 
