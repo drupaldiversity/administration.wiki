@@ -1,13 +1,11 @@
 ## Guideline Navigation
 
-### [Participant Guidelines](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#participation-guidelines)
-* [Anti-Harassment Policy](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#anti-harassment-policy)
-* [Participation Guidelines](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#participant-guidelines)
-* [Additional considerations for in-person DD&I spaces](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#additional-considerations-for-in-person-ddi-spaces)
+### [Participant Guidelines](https://www.drupal.org/docs/8/modules/drupal-diversity-inclusion/drupal-diversity-inclusion-participation-moderation-0)
+* [Anti-Harassment Policy](https://www.drupal.org/docs/8/modules/drupal-diversity-inclusion/drupal-diversity-inclusion-participation-moderation/anti)
 
-### [Moderation Guidelines](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#moderation-guidelines)
-* [Tiered Responses](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#tiered-responses)
-* [Non-Tiered Response Banning](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#non-tiered-response-banning)
-* [Moderation examples](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#moderation-examples)
-* [Tips for slack moderators](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#tips-for-slack-moderators)
-* [Resources](https://github.com/drupaldiversity/administration/wiki/Drupal-Diversity-&-Inclusion-Participation-&-Moderation-Guidelines#resources)
+### [Moderation Guidelines](https://www.drupal.org/docs/8/modules/drupal-diversity-inclusion/drupal-diversity-inclusion-participation-moderation-1), including:
+* Tiered Responses
+* Non-Tiered Response Banning
+* Moderation examples
+* Tips for slack moderators
+* Resources
