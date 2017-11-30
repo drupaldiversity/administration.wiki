@@ -1,1 +1,1 @@
-# Participation Guidelines have moved to drupal.org: [https://www.drupal.org/docs/8/modules/drupal-diversity-inclusion/drupal-diversity-inclusion-participation-moderation](https://www.drupal.org/docs/8/modules/drupal-diversity-inclusion/drupal-diversity-inclusion-participation-moderation).
+# Participation Guidelines have moved to [drupal.org](https://www.drupal.org/docs/8/modules/drupal-diversity-inclusion/drupal-diversity-inclusion-participation-moderation).
